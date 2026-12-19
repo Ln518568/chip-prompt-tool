@@ -32,7 +32,7 @@
 
 ## 三、界面总览
 
-![界面总览](V1.0.2.png)
+<img src="https://github.com/Ln518568/chip-prompt-tool/blob/main/V1.1.1-main.png" width="900" alt="V1.1.1 界面总览">
 
 - **顶部页签**切换模式：提示词模式 / 打标模式 / 打标库 / 标签库（装了 ComfyUI 联动插件后还会出现「ComfyUI 联动」页签）。
 - 顶栏右侧按钮（程序里均为线条小图标，从左到右）：
